@@ -1,0 +1,40 @@
+#EXTM3U
+#EXTINF:-1 tvg-logo="https://i.hizliresim.com/8xzjgqv.jpg" group-title="Freeshot-Panel", A Spor
+#EXTVLCOPT:http-referrer=https://wideiptv.top/
+https://cdn.hdm1.net/ASPORTR/index.m3u8?token=QVNQT1JUUnxub19jaGVja19pcHwxNzk3NzY4MTE5.7dec3ff4a3ef967dcab4c9b464fd67d46f1f1dd7be4adb49ff3b6dc63d97fc28
+#EXTINF:-1 tvg-logo="https://i.hizliresim.com/8xzjgqv.jpg" group-title="Freeshot-Panel", EUROSPORT 2 Turkey
+#EXTVLCOPT:http-referrer=https://wideiptv.top/
+https://cdn.hdm1.net/Euro2TR/index.m3u8?token=RXVybzJUUnxub19jaGVja19pcHwxNzk3NzY4MTIz.62a22b4c1b398cf9ddfd3c46f50451d9cb014ed88a2ad1b11a7fb922261e4f71
+#EXTINF:-1 tvg-logo="https://i.hizliresim.com/8xzjgqv.jpg" group-title="Freeshot-Panel", EUROSPORT 1 Turkey
+#EXTVLCOPT:http-referrer=https://wideiptv.top/
+https://cdn.hdm1.net/Euro1TR/index.m3u8?token=RXVybzFUUnxub19jaGVja19pcHwxNzk3NzY4MTI2.5a01692d2bdd0946a35ead76c0c48aff450cd99a5da5fa0f1ebd7b15c160b6c3
+#EXTINF:-1 tvg-logo="https://i.hizliresim.com/8xzjgqv.jpg" group-title="Freeshot-Panel", sports tv Turkey
+#EXTVLCOPT:http-referrer=https://wideiptv.top/
+https://cdn.hdm1.net/SportsTV/index.m3u8?token=U3BvcnRzVFZ8bm9fY2hlY2tfaXB8MTc5Nzc2ODEyOQ==.ecf3d7b27e122c25f83511c8b63398c612f5ee0454fb982f69027d7394b1cc38
+#EXTINF:-1 tvg-logo="https://i.hizliresim.com/8xzjgqv.jpg" group-title="Freeshot-Panel", Tivibu SPOR 3 Turkey
+#EXTVLCOPT:http-referrer=https://wideiptv.top/
+https://cdn.hdm1.net/TivibuSPOR3/index.m3u8?token=VGl2aWJ1U1BPUjN8bm9fY2hlY2tfaXB8MTc5Nzc2ODEzMg==.e6a2ecadb7ae6e07424957d0cf4e28587baf20cf18e77d137932d65f2b3279b6
+#EXTINF:-1 tvg-logo="https://i.hizliresim.com/8xzjgqv.jpg" group-title="Freeshot-Panel", Tivibu SPOR 2 Turkey
+#EXTVLCOPT:http-referrer=https://wideiptv.top/
+https://cdn.hdm1.net/TivibuSPOR2/index.m3u8?token=VGl2aWJ1U1BPUjJ8bm9fY2hlY2tfaXB8MTc5Nzc2ODEzNg==.9a93bbf351a5f017d8ebf3b8d821285bcbbd060c4d25670fa21e521a9ff52aa9
+#EXTINF:-1 tvg-logo="https://i.hizliresim.com/8xzjgqv.jpg" group-title="Freeshot-Panel", Tivibu SPOR Turkey
+#EXTVLCOPT:http-referrer=https://wideiptv.top/
+https://cdn.hdm1.net/TivibuSPOR/index.m3u8?token=VGl2aWJ1U1BPUnxub19jaGVja19pcHwxNzk3NzY4MTM5.46392b8d1b181eaee6d1b25113735093e56957c73e58f2910a6afb6326cbaeac
+#EXTINF:-1 tvg-logo="https://i.hizliresim.com/8xzjgqv.jpg" group-title="Freeshot-Panel", TRT Spor Yıldız Turk...
+#EXTVLCOPT:http-referrer=https://wideiptv.top/
+https://cdn.hdm1.net/TRTSPORY/index.m3u8?token=VFJUU1BPUll8bm9fY2hlY2tfaXB8MTc5Nzc2ODE1NQ==.62718c5f0de2c64b2f813caf1aba3a38fa67f53729f2f3acf15b1676a99fb7a6
+#EXTINF:-1 tvg-logo="https://i.hizliresim.com/8xzjgqv.jpg" group-title="Freeshot-Panel", beIN SPORTS 5 Turkey
+#EXTVLCOPT:http-referrer=https://wideiptv.top/
+https://cdn.hdm1.net/beINSPORTS5TR/index.m3u8?token=YmVJTlNQT1JUUzVUUnxub19jaGVja19pcHwxNzk3NzY4MTU4.ab2fc8deef67e038ee38a19028ccf822abdd25c2d4cf1be7f93b9b5120217437
+#EXTINF:-1 tvg-logo="https://i.hizliresim.com/8xzjgqv.jpg" group-title="Freeshot-Panel", beIN SPORTS 4 Turkey
+#EXTVLCOPT:http-referrer=https://wideiptv.top/
+https://cdn.hdm1.net/BEINSPORT4TR/index.m3u8?token=QkVJTlNQT1JUNFRSfG5vX2NoZWNrX2lwfDE3OTc3NjgxNjE=.9f5e90b883483ed39df3737f4662a3a11f5094abdc01e3658e79c2bc7fe1bbdd
+#EXTINF:-1 tvg-logo="https://i.hizliresim.com/8xzjgqv.jpg" group-title="Freeshot-Panel", beIN SPORTS 3 Turkey
+#EXTVLCOPT:http-referrer=https://wideiptv.top/
+https://cdn.hdm1.net/beINSPORTS3TR/index.m3u8?token=YmVJTlNQT1JUUzNUUnxub19jaGVja19pcHwxNzk3NzY4MTY1.063ecf690b31645e319a9a2d8017eeff8af726c97560e1fd8c9599d13b06b58c
+#EXTINF:-1 tvg-logo="https://i.hizliresim.com/8xzjgqv.jpg" group-title="Freeshot-Panel", beIN SPORTS 2 Turkey
+#EXTVLCOPT:http-referrer=https://wideiptv.top/
+https://cdn.hdm1.net/beINSPORTS2TR/index.m3u8?token=YmVJTlNQT1JUUzJUUnxub19jaGVja19pcHwxNzk3NzY4MTY4.8bb62a7a3c256512c0db5821b5ba16b3b775ee9120b59616b783e1df59d3541e
+#EXTINF:-1 tvg-logo="https://i.hizliresim.com/8xzjgqv.jpg" group-title="Freeshot-Panel", beIN SPORTS 1 Turkey
+#EXTVLCOPT:http-referrer=https://wideiptv.top/
+https://cdn.hdm1.net/beINSPORTS1TR/index.m3u8?token=YmVJTlNQT1JUUzFUUnxub19jaGVja19pcHwxNzk3NzY4MTcx.c9f9402e01437d23b02341d31adfb387455302e8b6b733e18033a12c4e41d400
