@@ -30,6 +30,23 @@ jobs:
       - name: Run RecTV
         run: python3 rectv.py || true
 
+      - name: Merge into all.m3u
+        run: |
+          python3 -c '
+          import glob
+          out = ["#EXTM3U"]
+          for p in sorted(glob.glob("*.m3u")):
+              if p == "all.m3u":
+                  continue
+              with open(p, encoding="utf-8", errors="ignore") as f:
+                  for line in f:
+                      s = line.rstrip("\r\n")
+                      if s and s != "#EXTM3U":
+                          out.append(s)
+          with open("all.m3u", "w", encoding="utf-8") as f:
+              f.write("\n".join(out) + "\n")
+          '
+
       - name: Commit and push if changed
         run: |
           git config user.name "github-actions[bot]"
