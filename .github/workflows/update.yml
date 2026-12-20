@@ -27,6 +27,9 @@ jobs:
       - name: Run Freeshot (Turkiye)
         run: python3 Deathless-freehost.py turkey || true
 
+      - name: Run RecTV
+        run: python3 rectv.py || true
+
       - name: Commit and push if changed
         run: |
           git config user.name "github-actions[bot]"
