@@ -9,12 +9,6 @@ https://one.st23.lol/hls/bs2/index.m3u8
 https://one.st23.lol/hls/bs3/index.m3u8
 #EXTINF:-1 group-title="DeaTHLesS",Bein Sports 4
 https://one.st23.lol/hls/bs4/index.m3u8
-#EXTINF:-1 group-title="DeaTHLesS",Bein Sports 5
-https://one.st23.lol/hls/bs5/index.m3u8
-#EXTINF:-1 group-title="DeaTHLesS",Bein Sports Max 1
-https://one.st23.lol/hls/bsmax1/index.m3u8
-#EXTINF:-1 group-title="DeaTHLesS",Bein Sports Max 2
-https://one.st23.lol/hls/bsmax2/index.m3u8
 #EXTINF:-1 group-title="DeaTHLesS",S SPORT 1
 https://one.st23.lol/hls/ss11/index.m3u8?expires=1797897600&sig=9hMGVMstsKBPDYWnqNtWXQ
 #EXTINF:-1 group-title="DeaTHLesS",S SPORT 2
