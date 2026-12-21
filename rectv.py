@@ -255,9 +255,14 @@ def save_m3u(output_path: str) -> tuple[str, int]:
             slot = match_bein_slot(title)
             if slot and bein_domain:
                 gen_url = f"{bein_domain}/hls/{slot}/index.m3u8"
-                lines.append(f'#EXTINF:-1 group-title="{group}",{title}')
-                lines.append(gen_url)
-                exported += 1
+                try:
+                    st, _ = http_get_text(gen_url, timeout=5)
+                    if st == 200:
+                        lines.append(f'#EXTINF:-1 group-title="{group}",{title}')
+                        lines.append(gen_url)
+                        exported += 1
+                except Exception:
+                    pass
 
     with open(output_path, "w", encoding="utf-8") as f:
         f.write("\n".join(lines) + "\n")

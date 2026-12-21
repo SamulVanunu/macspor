@@ -12,7 +12,7 @@ HEADERS = {
 OUTPUT_FILE = "DeaTHLesS-Mahsunsports.m3u"
 
 CHANNELS = [
-    "batutest", "androstreamlivebs1", "androstreamlivebs2", "androstreamlivebs3",
+    "androstreamlivebs1", "androstreamlivebs2", "androstreamlivebs3",
     "androstreamlivebs4", "androstreamlivebs5", "androstreamlivebsm1", "androstreamlivebsm2",
     "androstreamlivess1", "androstreamlivess2", "androstreamlivets", "androstreamlivets1",
     "androstreamlivets2", "androstreamlivets3", "androstreamlivets4", "androstreamlivesm1",
@@ -31,6 +31,37 @@ def check_domain(index):
     except:
         return None
     return None
+
+CHANNEL_NAMES = {
+    "androstreamlivebs1": "beIN Sports 1",
+    "androstreamlivebs2": "beIN Sports 2",
+    "androstreamlivebs3": "beIN Sports 3",
+    "androstreamlivebs4": "beIN Sports 4",
+    "androstreamlivebs5": "beIN Sports 5",
+    "androstreamlivebsm1": "beIN Sports Max 1",
+    "androstreamlivebsm2": "beIN Sports Max 2",
+    "androstreamlivess1": "S Sport 1",
+    "androstreamlivess2": "S Sport 2",
+    "androstreamlivessplus1": "S Sport Plus 1",
+    "androstreamlivets": "Tivibu Spor",
+    "androstreamlivets1": "Tivibu Spor 1",
+    "androstreamlivets2": "Tivibu Spor 2",
+    "androstreamlivets3": "Tivibu Spor 3",
+    "androstreamlivets4": "Tivibu Spor 4",
+    "androstreamlivesm1": "Smart Spor 1",
+    "androstreamlivesm2": "Smart Spor 2",
+    "androstreamlivees1": "Eurosport 1",
+    "androstreamlivees2": "Eurosport 2",
+    "androstreamlivetb": "Tabii Spor",
+    "androstreamlivetb1": "Tabii Spor 1",
+    "androstreamlivetb2": "Tabii Spor 2",
+    "androstreamlivetb3": "Tabii Spor 3",
+    "androstreamlivetb4": "Tabii Spor 4",
+    "androstreamlivetb5": "Tabii Spor 5",
+    "androstreamlivetb6": "Tabii Spor 6",
+    "androstreamlivetb7": "Tabii Spor 7",
+    "androstreamlivetb8": "Tabii Spor 8",
+}
 
 def main():
     active_site = None
@@ -87,42 +118,15 @@ def main():
     working_server = working_server.rstrip('/')
     referer_line = f"#EXTVLCOPT:http-referrer={active_site}/"
 
-CHANNEL_NAMES = {
-    "batutest": "Test",
-    "androstreamlivebs1": "beIN Sports 1",
-    "androstreamlivebs2": "beIN Sports 2",
-    "androstreamlivebs3": "beIN Sports 3",
-    "androstreamlivebs4": "beIN Sports 4",
-    "androstreamlivebs5": "beIN Sports 5",
-    "androstreamlivebsm1": "beIN Sports Max 1",
-    "androstreamlivebsm2": "beIN Sports Max 2",
-    "androstreamlivess1": "S Sport 1",
-    "androstreamlivess2": "S Sport 2",
-    "androstreamlivessplus1": "S Sport Plus 1",
-    "androstreamlivets": "Tivibu Spor",
-    "androstreamlivets1": "Tivibu Spor 1",
-    "androstreamlivets2": "Tivibu Spor 2",
-    "androstreamlivets3": "Tivibu Spor 3",
-    "androstreamlivets4": "Tivibu Spor 4",
-    "androstreamlivesm1": "Smart Spor 1",
-    "androstreamlivesm2": "Smart Spor 2",
-    "androstreamlivees1": "Eurosport 1",
-    "androstreamlivees2": "Eurosport 2",
-    "androstreamlivetb": "Tabii Spor",
-    "androstreamlivetb1": "Tabii Spor 1",
-    "androstreamlivetb2": "Tabii Spor 2",
-    "androstreamlivetb3": "Tabii Spor 3",
-    "androstreamlivetb4": "Tabii Spor 4",
-    "androstreamlivetb5": "Tabii Spor 5",
-    "androstreamlivetb6": "Tabii Spor 6",
-    "androstreamlivetb7": "Tabii Spor 7",
-    "androstreamlivetb8": "Tabii Spor 8",
-}
-
     lines = ["#EXTM3U"]
     for cid in CHANNELS:
         furl = f"{working_server}/{cid}.m3u8" if "checklist" in working_server else f"{working_server}/checklist/{cid}.m3u8"
         furl = furl.replace("checklist//", "checklist/")
+        try:
+            if requests.get(furl, headers={'Referer': active_site + "/"}, verify=False, timeout=4).status_code != 200:
+                continue
+        except Exception:
+            continue
         cname = CHANNEL_NAMES.get(cid, cid)
         lines.append(f'#EXTINF:-1 group-title="Spor",{cname}')
         lines.append(referer_line)

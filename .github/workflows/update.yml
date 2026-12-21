@@ -22,49 +22,74 @@ jobs:
         run: pip install -q requests beautifulsoup4
 
       - name: Run Mahsunsports
-        run: python3 DeaTHLesS-Mahsunsports.py || true
-
-      - name: Run Freeshot (Turkiye)
-        run: python3 Deathless-freehost.py turkey || true
+        continue-on-error: true
+        run: python3 DeaTHLesS-Mahsunsports.py
 
       - name: Run RecTV
-        run: python3 rectv.py || true
+        continue-on-error: true
+        run: python3 rectv.py
 
       - name: Fetch TR (iptv-org)
-        run: curl -fsSL "https://iptv-org.github.io/iptv/countries/tr.m3u" -o sinema.m3u || true
+        continue-on-error: true
+        run: curl -fsSL "https://iptv-org.github.io/iptv/countries/tr.m3u" -o sinema.m3u
 
       - name: Merge into all.m3u
         run: |
           python3 -c '
           import glob, re
           CAT_MAP = {
-              "sport": "Spor", "mahsunsports": "Spor", "deathless": "Spor",
+              "sport": "Spor", "mahsunsports": "Spor",
               "news": "Haber", "movie": "Sinema", "cinema": "Sinema",
               "documentary": "Belgesel", "kid": "Çocuk", "animation": "Çocuk",
               "music": "Müzik", "religious": "Dini", "general": "Ulusal",
-              "entertainment": "Eğlence", "freeshot": "Ulusal",
+              "entertainment": "Eğlence",
           }
+          NAME_RULES = [
+              (r"spor|sport|dazn|espn|ufc|nba|fb tv|tivibu|smart|eurosport|bein|tabii", "Spor"),
+              (r"haber|news|cnn|ntv|tv ?100|bloomberg|halk|tele ?1|tgrt|ahaber|a haber|habertürk|haberturk|krt|flash|ülke", "Haber"),
+              (r"sinema|fx|film|movie", "Sinema"),
+              (r"belgesel|discovery|history|geo|earth|animal|docubox|nature|tarih|yaban", "Belgesel"),
+              (r"disney|cart(o)?on|nickelodeon|minika|trt çocuk|çocuk|baby", "Çocuk"),
+              (r"muzik|müzik|power|dream|nr1|number 1|kral", "Müzik"),
+              (r"semerkand|diyanet|lalegül|dost", "Dini"),
+          ]
           def map_cat(raw):
               low = raw.lower()
               for k, v in CAT_MAP.items():
                   if k in low:
                       return v
               return "Diğer"
+          def by_name(n):
+              low = n.lower()
+              for pat, cat in NAME_RULES:
+                  if re.search(pat, low):
+                      return cat
+              return "Ulusal"
           out = ["#EXTM3U"]
-          for p in sorted(glob.glob("*.m3u")):
-              if p == "all.m3u":
+          seen_urls = set()
+          for p in ["DeaTHLesS-Mahsunsports.m3u", "DeaTHLesSTv.m3u", "sinema.m3u"]:
+              try:
+                  with open(p, encoding="utf-8", errors="ignore") as f:
+                      lines = [l.rstrip("\r\n") for l in f]
+              except FileNotFoundError:
                   continue
-              with open(p, encoding="utf-8", errors="ignore") as f:
-                  for line in f:
-                      s = line.rstrip("\r\n")
-                      if not s or s == "#EXTM3U":
-                          continue
+              pending = []
+              for s in lines:
+                  if not s or s == "#EXTM3U":
+                      continue
+                  if s.startswith("#"):
                       if s.startswith("#EXTINF"):
                           m = re.search(r"group-title=\"([^\"]*)\"", s)
                           if m:
-                              new_cat = map_cat(m.group(1))
+                              new_cat = by_name(s.rsplit(",", 1)[-1]) if m.group(1) == "DeaTHLesS" else map_cat(m.group(1))
                               s = re.sub(r"group-title=\"[^\"]*\"", f"group-title=\"{new_cat}\"", s)
-                      out.append(s)
+                      pending.append(s)
+                  else:
+                      if s not in seen_urls:
+                          seen_urls.add(s)
+                          out.extend(pending)
+                          out.append(s)
+                      pending = []
           with open("all.m3u", "w", encoding="utf-8") as f:
               f.write("\n".join(out) + "\n")
           '
