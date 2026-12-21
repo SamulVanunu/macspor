@@ -31,7 +31,9 @@ jobs:
 
       - name: Fetch TR (iptv-org)
         continue-on-error: true
-        run: curl -fsSL "https://iptv-org.github.io/iptv/countries/tr.m3u" -o sinema.m3u
+        run: |
+          curl -fsSL "https://iptv-org.github.io/iptv/countries/tr.m3u" -o sinema.m3u
+          curl -fsSL "https://iptv-org.github.io/iptv/languages/tur.m3u" -o tur.m3u
 
       - name: Merge into all.m3u
         run: |
@@ -40,7 +42,7 @@ jobs:
           CAT_MAP = {
               "sport": "Spor", "mahsunsports": "Spor",
               "news": "Haber", "movie": "Sinema", "cinema": "Sinema",
-              "documentary": "Belgesel", "kid": "Çocuk", "animation": "Çocuk",
+              "sinema": "Sinema", "çocuk": "Çocuk", "documentary": "Belgesel", "kid": "Çocuk", "animation": "Çocuk",
               "music": "Müzik", "religious": "Dini", "general": "Ulusal",
               "entertainment": "Eğlence",
           }
@@ -67,7 +69,7 @@ jobs:
               return "Ulusal"
           out = ["#EXTM3U"]
           seen_urls = set()
-          for p in ["DeaTHLesS-Mahsunsports.m3u", "DeaTHLesSTv.m3u", "sinema.m3u"]:
+          for p in ["DeaTHLesS-Mahsunsports.m3u", "DeaTHLesSTv.m3u", "sinema.m3u", "tur.m3u", "tematik.m3u"]:
               try:
                   with open(p, encoding="utf-8", errors="ignore") as f:
                       lines = [l.rstrip("\r\n") for l in f]
