@@ -30,6 +30,9 @@ jobs:
       - name: Run RecTV
         run: python3 rectv.py || true
 
+      - name: Fetch Sinema (iptv-org)
+        run: curl -fsSL "https://iptv-org.github.io/iptv/categories/movies.m3u" -o sinema.m3u || true
+
       - name: Merge into all.m3u
         run: |
           python3 -c '
