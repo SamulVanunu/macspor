@@ -36,7 +36,20 @@ jobs:
       - name: Merge into all.m3u
         run: |
           python3 -c '
-          import glob
+          import glob, re
+          CAT_MAP = {
+              "sport": "Spor", "mahsunsports": "Spor", "deathless": "Spor",
+              "news": "Haber", "movie": "Sinema", "cinema": "Sinema",
+              "documentary": "Belgesel", "kid": "Çocuk", "animation": "Çocuk",
+              "music": "Müzik", "religious": "Dini", "general": "Ulusal",
+              "entertainment": "Eğlence", "freeshot": "Ulusal",
+          }
+          def map_cat(raw):
+              low = raw.lower()
+              for k, v in CAT_MAP.items():
+                  if k in low:
+                      return v
+              return "Diğer"
           out = ["#EXTM3U"]
           for p in sorted(glob.glob("*.m3u")):
               if p == "all.m3u":
@@ -44,8 +57,14 @@ jobs:
               with open(p, encoding="utf-8", errors="ignore") as f:
                   for line in f:
                       s = line.rstrip("\r\n")
-                      if s and s != "#EXTM3U":
-                          out.append(s)
+                      if not s or s == "#EXTM3U":
+                          continue
+                      if s.startswith("#EXTINF"):
+                          m = re.search(r"group-title=\"([^\"]*)\"", s)
+                          if m:
+                              new_cat = map_cat(m.group(1))
+                              s = re.sub(r"group-title=\"[^\"]*\"", f"group-title=\"{new_cat}\"", s)
+                      out.append(s)
           with open("all.m3u", "w", encoding="utf-8") as f:
               f.write("\n".join(out) + "\n")
           '
