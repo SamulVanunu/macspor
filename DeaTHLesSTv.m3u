@@ -1,58 +1,66 @@
 #EXTM3U
 #EXTINF:-1 group-title="DeaTHLesS",Bein Sports Haber
-https://one.st23.lol/hls/bshaber/index.m3u8?expires=1798891200&sig=ruIqTbioCW3EX0-kbwHvVg
+https://one.st23.lol/hls/bshaber/index.m3u8?expires=1798912800&sig=N_7XZxI04PfHhqcQPqTQIQ
+#EXTINF:-1 group-title="DeaTHLesS",Bein Sports 1
+https://one.st23.lol/hls/bs1/index.m3u8
+#EXTINF:-1 group-title="DeaTHLesS",Bein Sports 2
+https://one.st23.lol/hls/bs2/index.m3u8
+#EXTINF:-1 group-title="DeaTHLesS",Bein Sports 3
+https://one.st23.lol/hls/bs3/index.m3u8
+#EXTINF:-1 group-title="DeaTHLesS",Bein Sports 4
+https://one.st23.lol/hls/bs4/index.m3u8
 #EXTINF:-1 group-title="DeaTHLesS",S SPORT 1
-https://one.st23.lol/hls/ss11/index.m3u8?expires=1798891200&sig=DbUqeZDLQbH6CvYuRKYZLQ
+https://one.st23.lol/hls/ss11/index.m3u8?expires=1798912800&sig=VPE5Y5s3sgxXdAfFjfU4_Q
 #EXTINF:-1 group-title="DeaTHLesS",S SPORT 2
-https://one.st23.lol/hls/ss2/index.m3u8?expires=1798891200&sig=BX9_v2i-I1VwyISoISlA3A
+https://one.st23.lol/hls/ss2/index.m3u8?expires=1798912800&sig=L2txdEq6mYV1sS0wdwsaVg
 #EXTINF:-1 group-title="DeaTHLesS",Spor Smart 1
-https://lord.mariuannastluisborg.autos/smart1/index.m3u8?expires=1798891200&sig=tvHftsA4zOCFphMHtdLU_g
+https://lord.mariuannastluisborg.autos/smart1/index.m3u8?expires=1798912800&sig=8kBsfBhboHN-ji8_Im6jCg
 #EXTINF:-1 group-title="DeaTHLesS",Spor Smart 2
-https://lord.mariuannastluisborg.autos/smart2/index.m3u8?expires=1798891200&sig=fgRMVfsm3gRHXvlc1NTTLw
+https://lord.mariuannastluisborg.autos/smart2/index.m3u8?expires=1798912800&sig=y2h6LldPbBvibb2uK3hT-g
 #EXTINF:-1 group-title="DeaTHLesS",Euro Sport 1
-https://lord.mariuannastluisborg.autos/euro11/index.m3u8?expires=1798891200&sig=jIJXDjG7ZnaWEdx-cuafSQ
+https://lord.mariuannastluisborg.autos/euro11/index.m3u8?expires=1798912800&sig=RuvDZk-CG7QrbKWbZ2K0Xg
 #EXTINF:-1 group-title="DeaTHLesS",Euro Sport 2
-https://lord.mariuannastluisborg.autos/euro22/index.m3u8?expires=1798891200&sig=Xwf3Z8pybuj5ZTtCX79k-g
+https://lord.mariuannastluisborg.autos/euro22/index.m3u8?expires=1798912800&sig=bmYu2yFVNlnKwYTQbXF0kA
 #EXTINF:-1 group-title="DeaTHLesS",Tivibu Spor 1
-https://one.st23.lol/hls/t1/index.m3u8?expires=1798891200&sig=ZwJTR0Mbclv5W_HHeM44Mg
+https://one.st23.lol/hls/t1/index.m3u8?expires=1798912800&sig=92BpSunCPGRRgJonLJnrzg
 #EXTINF:-1 group-title="DeaTHLesS",Tivibu Spor 2
-https://one.st23.lol/hls/t2/index.m3u8?expires=1798891200&sig=SNpaHRMK1-wcMo14v1l4BQ
+https://one.st23.lol/hls/t2/index.m3u8?expires=1798912800&sig=gUbOCgnFwnYstgz_CKytUQ
 #EXTINF:-1 group-title="DeaTHLesS",Tivibu Spor 3
-https://one.st23.lol/hls/t3/index.m3u8?expires=1798891200&sig=ZVs4Nirak1bRjiIefErWoA
+https://one.st23.lol/hls/t3/index.m3u8?expires=1798912800&sig=yPUFNu-Nail_ZKEDtRhSHw
 #EXTINF:-1 group-title="DeaTHLesS",Trt Spor HD
 https://trt.daioncdn.net/trtspor/master.m3u8?app=web&platform=trtspor
 #EXTINF:-1 group-title="DeaTHLesS",A Spor HD
-https://one.st23.lol/hls/aspor/index.m3u8?expires=1798891200&sig=PhbmMoEPWUYQNzPj3apcVA
+https://one.st23.lol/hls/aspor/index.m3u8?expires=1798912800&sig=Hwj_JbLqqnKLhkVQ7RfPiw
 #EXTINF:-1 group-title="DeaTHLesS",FB TV
-https://lord.mariuannastluisborg.autos/fbtv/index.m3u8?expires=1798891200&sig=AtAnoJMEQM56_Gb3k6EMqg
+https://lord.mariuannastluisborg.autos/fbtv/index.m3u8?expires=1798912800&sig=nyUK29nawqb26swlpk-fmg
 #EXTINF:-1 group-title="DeaTHLesS",Animal Planet
-https://one.st23.lol/hls/animal/index.m3u8?expires=1798891200&sig=DN0SwkbH5jK_XDXJzvxjRw
+https://one.st23.lol/hls/animal/index.m3u8?expires=1798912800&sig=ShvJAySJ6-uvq2JFQ_JcTw
 #EXTINF:-1 group-title="DeaTHLesS",Sky Sports F1
-https://one.st23.lol/hls/skyf1/index.m3u8?expires=1798891200&sig=Z26AWkk8fUVc7x5pltCkTA
+https://one.st23.lol/hls/skyf1/index.m3u8?expires=1798912800&sig=wIB00_II-chFN8IshboBdw
 #EXTINF:-1 group-title="DeaTHLesS",Sky Sports Main Event
-https://one.st23.lol/hls/skymain/index.m3u8?expires=1798891200&sig=i2l1sUPp4Hc6xRsmUKV3Bg
+https://one.st23.lol/hls/skymain/index.m3u8?expires=1798912800&sig=eDfKIKQpLpqxibOBKaWcPw
 #EXTINF:-1 group-title="DeaTHLesS",Sky Sports Football
-https://one.st23.lol/hls/skyfb/index.m3u8?expires=1798891200&sig=wbhuVFGABUFvzN0Sp_rg5A
+https://one.st23.lol/hls/skyfb/index.m3u8?expires=1798912800&sig=c7Z970tcTvaxxdR1Q1N2dg
 #EXTINF:-1 group-title="DeaTHLesS",Sky Sports Action
-https://one.st23.lol/hls/skyact/index.m3u8?expires=1798891200&sig=JhfS7HbjpU0JrI_sZsw4hw
+https://one.st23.lol/hls/skyact/index.m3u8?expires=1798912800&sig=OvT19M6wy6xC7C1wMgcyfg
 #EXTINF:-1 group-title="DeaTHLesS",TNT Sports 1
-https://one.st23.lol/hls/tnt1/index.m3u8?expires=1798891200&sig=lcswmKWFGYsgT6UIeDTdew
+https://one.st23.lol/hls/tnt1/index.m3u8?expires=1798912800&sig=HDrQJ63tWypZlNnLbg-sVA
 #EXTINF:-1 group-title="DeaTHLesS",TNT Sports 2
-https://one.st23.lol/hls/tnt2/index.m3u8?expires=1798891200&sig=kb5QdRDo_CK5K6eBAvGIfg
+https://one.st23.lol/hls/tnt2/index.m3u8?expires=1798912800&sig=GnImtCuIMWeUhW_n9HPH8w
 #EXTINF:-1 group-title="DeaTHLesS",DAZN 1
-https://one.st23.lol/hls/dazn1/index.m3u8?expires=1798891200&sig=Zf_xlu__9SXBxvId7yoJNw
+https://one.st23.lol/hls/dazn1/index.m3u8?expires=1798912800&sig=jdqTFG-ys8uHLN6PAC21Gw
 #EXTINF:-1 group-title="DeaTHLesS",DAZN 2
-https://one.st23.lol/hls/dazn2/index.m3u8?expires=1798891200&sig=i9bnV40vouMcE7_oVp8qzg
+https://one.st23.lol/hls/dazn2/index.m3u8?expires=1798912800&sig=9DcSTTG_ryMdXE3pOW9jZQ
 #EXTINF:-1 group-title="DeaTHLesS",ESPN 1
-https://one.st23.lol/hls/espn1/index.m3u8?expires=1798891200&sig=FRKruHqQ-5ToGXaYaG5wnQ
+https://one.st23.lol/hls/espn1/index.m3u8?expires=1798912800&sig=aexfmwpspeBMXRD7G2YWQA
 #EXTINF:-1 group-title="DeaTHLesS",Sky Sport 1
-https://one.st23.lol/hls/skys1/index.m3u8?expires=1798891200&sig=09FmMhaQNHGoIRij2Z5hSw
+https://one.st23.lol/hls/skys1/index.m3u8?expires=1798912800&sig=Weet-H0DCQ5CON1GmKqVzw
 #EXTINF:-1 group-title="DeaTHLesS",UFC Fight Pass
-https://one.st23.lol/hls/ufc1/index.m3u8?expires=1798891200&sig=6Vu5prL_ycj6h2Bl_2OG_Q
+https://one.st23.lol/hls/ufc1/index.m3u8?expires=1798912800&sig=HQ3kiWWjIwQlCwRsFPD4Tw
 #EXTINF:-1 group-title="DeaTHLesS",DAZN UFC 1
-https://one.st23.lol/hls/daznufc/index.m3u8?expires=1798891200&sig=NT5e11pK2XkakUXtTQX40g
+https://one.st23.lol/hls/daznufc/index.m3u8?expires=1798912800&sig=_kvlnnoy3kzCze0Uu0c0mg
 #EXTINF:-1 group-title="DeaTHLesS",Nba TV
-https://lord.mariuannastluisborg.autos/yayinnbatv/index.m3u8?expires=1798891200&sig=3u9B5DkCZLLAiwTBIAG0nw
+https://lord.mariuannastluisborg.autos/yayinnbatv/index.m3u8?expires=1798912800&sig=KAOjxD1BVKyrrbM-U9Cdgw
 #EXTINF:-1 group-title="DeaTHLesS",HT SPOR HD
 https://ciner.daioncdn.net/ht-spor/ht-spor.m3u8?app=web&
 #EXTINF:-1 group-title="DeaTHLesS",EKOL SPORT
@@ -60,37 +68,37 @@ https://ekoltv-live.ercdn.net/ekolsport/ekolsport_1080p.m3u8
 #EXTINF:-1 group-title="DeaTHLesS",TRT 1
 https://tv-trt1.medya.trt.com.tr/master_1080.m3u8
 #EXTINF:-1 group-title="DeaTHLesS",TRT 1
-https://one.st23.lol/hls/trt1hd/index.m3u8?expires=1798891200&sig=IbgapIkvHQU1rncVp1kL1g
+https://one.st23.lol/hls/trt1hd/index.m3u8?expires=1798912800&sig=P7xvaQgOQ9VCRLgsrTXeUg
 #EXTINF:-1 group-title="DeaTHLesS",STAR TV
-https://one.st23.lol/hls/startv/index.m3u8?expires=1798891200&sig=5VzFo-rie1-A1je-oIOPGA
+https://one.st23.lol/hls/startv/index.m3u8?expires=1798912800&sig=ikDRJl5Zud8Kx2JqRGuoww
 #EXTINF:-1 group-title="DeaTHLesS",KANAL D
-https://one.st23.lol/hls/kanald/index.m3u8?expires=1798891200&sig=kOJd3F0GU7iT1J9A0POpvA
+https://one.st23.lol/hls/kanald/index.m3u8?expires=1798912800&sig=2oeIde6-b27CDc9KKnbNew
 #EXTINF:-1 group-title="DeaTHLesS",SHOW TV
-https://one.st23.lol/hls/show/index.m3u8?expires=1798891200&sig=7cFJSwsc79Kr9WblqnDkiQ
+https://one.st23.lol/hls/show/index.m3u8?expires=1798912800&sig=XzlObbS4NZBQPrqR2icR4g
 #EXTINF:-1 group-title="DeaTHLesS",ATV
-https://one.st23.lol/hls/atv/index.m3u8?expires=1798891200&sig=0KjM1ZVTX3DWp-zLqNcjSQ
+https://one.st23.lol/hls/atv/index.m3u8?expires=1798912800&sig=KAKiDR_yUTkahd-XcvwUXA
 #EXTINF:-1 group-title="DeaTHLesS",TV 8 HD
-https://one.st23.lol/hls/tv8/index.m3u8?expires=1798891200&sig=fFvsjT8OFCSAkBo1nrUykA
+https://one.st23.lol/hls/tv8/index.m3u8?expires=1798912800&sig=PyvCKouh9T9P9VGl2_BI3g
 #EXTINF:-1 group-title="DeaTHLesS",TV 8.5
-https://lord.mariuannastluisborg.autos/tv85/index.m3u8?expires=1798891200&sig=IT6t78VxkVIUsXWBJtmjdg
+https://lord.mariuannastluisborg.autos/tv85/index.m3u8?expires=1798912800&sig=22O2Mx376xrW4VOh4V9IFQ
 #EXTINF:-1 group-title="DeaTHLesS",FOX TV - NOW TV
-https://one.st23.lol/hls/fox/index.m3u8?expires=1798891200&sig=Z3BXK79ZlmoPRy65hdX4yQ
+https://one.st23.lol/hls/fox/index.m3u8?expires=1798912800&sig=TuqI_j0HYwCdb0wVQ32KXw
 #EXTINF:-1 group-title="DeaTHLesS",KANAL 7
 https://yurhnwtpys.turknet.ercdn.net/cvmbjbpmdx/kanal7/kanal7_1080p.m3u8
 #EXTINF:-1 group-title="DeaTHLesS",BEYAZ TV
 https://beyaztv-live.daioncdn.net/beyaztv/beyaztv.m3u8
 #EXTINF:-1 group-title="DeaTHLesS",TEVE 2 HD
-https://lord.mariuannastluisborg.autos/teve2/index.m3u8?expires=1798891200&sig=oF1eYfcWQiO5ykfTIKe1UQ
+https://lord.mariuannastluisborg.autos/teve2/index.m3u8?expires=1798912800&sig=lFF31rLoBcHtGEIVmWwKQw
 #EXTINF:-1 group-title="DeaTHLesS",TRT HABER HD
 https://tv-trthaber.medya.trt.com.tr/master_720.m3u8
 #EXTINF:-1 group-title="DeaTHLesS",HABER TURK HD
 https://rmtftbjlne.turknet.ercdn.net/bpeytmnqyp/haberturktv/haberturktv_1080p.m3u8
 #EXTINF:-1 group-title="DeaTHLesS",A HABER HD
-https://one.st23.lol/hls/ahaber/index.m3u8?expires=1798891200&sig=2EK5KTer8NFdEuKHLGA60w
+https://one.st23.lol/hls/ahaber/index.m3u8?expires=1798912800&sig=Qd2GzcIsi0ZxE-0XnnCflQ
 #EXTINF:-1 group-title="DeaTHLesS",CNN TURK HD
-https://one.st23.lol/hls/cnn/index.m3u8?expires=1798891200&sig=D6bLPtMEckWQmOqy5ReGXA
+https://one.st23.lol/hls/cnn/index.m3u8?expires=1798912800&sig=-GsCakEfu1dPOcAUE8TbXw
 #EXTINF:-1 group-title="DeaTHLesS",NTV HD
-https://lord.mariuannastluisborg.autos/ntv/index.m3u8?expires=1798891200&sig=PDCcdgjVfSw7482TTj7dlw
+https://lord.mariuannastluisborg.autos/ntv/index.m3u8?expires=1798912800&sig=o4_MbFwgXqbF9_MvogmQrQ
 #EXTINF:-1 group-title="DeaTHLesS",24 HABER HD
 https://tv.ensonhaber.com/tv24/tv24.m3u8
 #EXTINF:-1 group-title="DeaTHLesS",BLOOMBERG HT HD
@@ -102,57 +110,57 @@ https://tv.ensonhaber.com/haberglobal/haberglobal.m3u8
 #EXTINF:-1 group-title="DeaTHLesS",TGRT HABER HD
 https://canli.tgrthaber.com/tgrt.m3u8
 #EXTINF:-1 group-title="DeaTHLesS",ÜLKE TV HD
-https://lord.mariuannastluisborg.autos/ulke/index.m3u8?expires=1798891200&sig=NY3cKg8sg8RM1aYCdIByRA
+https://lord.mariuannastluisborg.autos/ulke/index.m3u8?expires=1798912800&sig=90nXx885mNP6_1lDX0YWdA
 #EXTINF:-1 group-title="DeaTHLesS",NATIONAL GEO HD
-https://one.st23.lol/hls/natgeo/index.m3u8?expires=1798891200&sig=cooHQA4m7jjYPDaCnPpe9Q
+https://one.st23.lol/hls/natgeo/index.m3u8?expires=1798912800&sig=jN60o7He3G2dL5BM2qIgHg
 #EXTINF:-1 group-title="DeaTHLesS",NATIONAL GEO WILD
-https://one.st23.lol/hls/natgeowild/index.m3u8?expires=1798891200&sig=Lq1G8AHMRV-jGknkCoFgcA
+https://one.st23.lol/hls/natgeowild/index.m3u8?expires=1798912800&sig=e529kBSsGGl-CpTh8yPyMA
 #EXTINF:-1 group-title="DeaTHLesS",HISTORY CHANNEL
-https://lord.mariuannastluisborg.autos/history/index.m3u8?expires=1798891200&sig=3kAdNBkyUTfp5RSe2QWwNA
+https://lord.mariuannastluisborg.autos/history/index.m3u8?expires=1798912800&sig=n5e3JvtgS9G2TWWnXOxFtQ
 #EXTINF:-1 group-title="DeaTHLesS",BBC EARTH HD
-https://one.st23.lol/hls/bbc/index.m3u8?expires=1798891200&sig=0w0dqko11Q1a_f9mDFLguw
+https://one.st23.lol/hls/bbc/index.m3u8?expires=1798912800&sig=iPmNlsdq6wePSMh7oyjqzA
 #EXTINF:-1 group-title="DeaTHLesS",TARİH TV
-https://one.st23.lol/hls/tarihtv/index.m3u8?expires=1798891200&sig=vaWdaEGovjnVyxoB5YCnsw
+https://one.st23.lol/hls/tarihtv/index.m3u8?expires=1798912800&sig=XcsrIERScQ13MDXIqcqvWg
 #EXTINF:-1 group-title="DeaTHLesS",Docubox
-https://lord.mariuannastluisborg.autos/docubox/index.m3u8?expires=1798891200&sig=DSJVhXpVOrZBdZN9dI3Fvg
+https://lord.mariuannastluisborg.autos/docubox/index.m3u8?expires=1798912800&sig=LI964ASjAdHbAgtFIXfRiA
 #EXTINF:-1 group-title="DeaTHLesS",TLC
-https://lord.mariuannastluisborg.autos/tlc/index.m3u8?expires=1798891200&sig=oSFXmLfbZvqdWaCt0yJ6-g
+https://lord.mariuannastluisborg.autos/tlc/index.m3u8?expires=1798912800&sig=MnpgeQ9CBfrrWAk6iY0V-w
 #EXTINF:-1 group-title="DeaTHLesS",EKOL TV
 https://ekoltv-live.ercdn.net/ekoltv/ekoltv_1080p.m3u8
 #EXTINF:-1 group-title="DeaTHLesS",DMAX HD
-https://lord.mariuannastluisborg.autos/dmax/index.m3u8?expires=1798891200&sig=2KYutNmVAbwlgXyNrsKZmQ
+https://lord.mariuannastluisborg.autos/dmax/index.m3u8?expires=1798912800&sig=dcq5KAwslIhPeNEJ_MAdXg
 #EXTINF:-1 group-title="DeaTHLesS",DISCOVERY CHANNEL
-https://one.st23.lol/hls/discovery/index.m3u8?expires=1798891200&sig=oFWu63DObFIfofVwRwqqcQ
+https://one.st23.lol/hls/discovery/index.m3u8?expires=1798912800&sig=swpomT6TFoQ2QiI9GzhMAQ
 #EXTINF:-1 group-title="DeaTHLesS",DISCOVERY SCIENCE
-https://lord.mariuannastluisborg.autos/discs/index.m3u8?expires=1798891200&sig=pEJEkLaRtjgsi65B0Y5mUA
+https://lord.mariuannastluisborg.autos/discs/index.m3u8?expires=1798912800&sig=c-eYtKUVFnkIM1H0n91ObA
 #EXTINF:-1 group-title="DeaTHLesS",TRT BELGESEL HD
 https://tv-trtbelgesel.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 group-title="DeaTHLesS",FX Kanalı
-https://lord.mariuannastluisborg.autos/fx/index.m3u8?expires=1798891200&sig=SlxYAvbW9XiUVy00rDdgpQ
+https://lord.mariuannastluisborg.autos/fx/index.m3u8?expires=1798912800&sig=C_a1_-fbVbI4k9DieYHqMA
 #EXTINF:-1 group-title="DeaTHLesS",GZT TV
 https://gzttv-live.lg.mncdn.com/gzttv-live/gzttv/playlist.m3u8
 #EXTINF:-1 group-title="DeaTHLesS",Bİ KANAL
 https://bikanal-live.ercdn.net/bikanal/bikanal_1080p.m3u8
 #EXTINF:-1 group-title="DeaTHLesS",Sinema TV
-https://lord.mariuannastluisborg.autos/sinema/index.m3u8?expires=1798891200&sig=ugEnANjx6I3Cr0Z_ode_1g
+https://lord.mariuannastluisborg.autos/sinema/index.m3u8?expires=1798912800&sig=0DzzYqn72aVYHUNZ7ztGNA
 #EXTINF:-1 group-title="DeaTHLesS",Sinema TV 2
-https://lord.mariuannastluisborg.autos/sinema2/index.m3u8?expires=1798891200&sig=eo_2W8KkAFGmoZ_7XqebHg
+https://lord.mariuannastluisborg.autos/sinema2/index.m3u8?expires=1798912800&sig=xoQ85p9Z30Bh4X1Wf362fQ
 #EXTINF:-1 group-title="DeaTHLesS",Sinema TV Aksiyon
-https://lord.mariuannastluisborg.autos/sinemaaksiyon2/index.m3u8?expires=1798891200&sig=Rd9-DxO8IlBztMNlWyRpQQ
+https://lord.mariuannastluisborg.autos/sinemaaksiyon2/index.m3u8?expires=1798912800&sig=XW5qsef5tfoj5makK-K2xg
 #EXTINF:-1 group-title="DeaTHLesS",Sinema TV Aksiyon
-https://lord.mariuannastluisborg.autos/sinemaaksiyon/index.m3u8?expires=1798891200&sig=Q4iPKXvZEb2aUnEXr9yBEQ
+https://lord.mariuannastluisborg.autos/sinemaaksiyon/index.m3u8?expires=1798912800&sig=fPZUYdguWEHJ55sfcpXSkw
 #EXTINF:-1 group-title="DeaTHLesS",Sinema TV Komedi
-https://lord.mariuannastluisborg.autos/sinemakomedi/index.m3u8?expires=1798891200&sig=O2Eji07qIOiIDM6oqWGcOw
+https://lord.mariuannastluisborg.autos/sinemakomedi/index.m3u8?expires=1798912800&sig=vgG3M3MRF94pbtDWOZ-ZSg
 #EXTINF:-1 group-title="DeaTHLesS",Sinema TV Yerli
-https://lord.mariuannastluisborg.autos/sinemayerli/index.m3u8?expires=1798891200&sig=cESuwVcjh6Fd01V9sUsA0Q
+https://lord.mariuannastluisborg.autos/sinemayerli/index.m3u8?expires=1798912800&sig=sda2XiRGS0Zc3n74jLJoug
 #EXTINF:-1 group-title="DeaTHLesS",Sinema TV Yerli
-https://lord.mariuannastluisborg.autos/sinemayerli2/index.m3u8?expires=1798891200&sig=xHC7RosaZoYsMZBO7ilikQ
+https://lord.mariuannastluisborg.autos/sinemayerli2/index.m3u8?expires=1798912800&sig=cE-aEKgmJaOrPNE8E8JDIg
 #EXTINF:-1 group-title="DeaTHLesS",Sinema TV Aile
-https://lord.mariuannastluisborg.autos/sinemaaile/index.m3u8?expires=1798891200&sig=e7UJWZ3s9YtNcWUlux6cag
+https://lord.mariuannastluisborg.autos/sinemaaile/index.m3u8?expires=1798912800&sig=jTW4G6w7PERL_0_4le1e4g
 #EXTINF:-1 group-title="DeaTHLesS",Sinema TV 1001
-https://lord.mariuannastluisborg.autos/sinema1001/index.m3u8?expires=1798891200&sig=BxrxReXYMTHXX73fkwAH2w
+https://lord.mariuannastluisborg.autos/sinema1001/index.m3u8?expires=1798912800&sig=-b-zEk-Fq8aHDw5VHLt9vg
 #EXTINF:-1 group-title="DeaTHLesS",Sinema TV 1002
-https://lord.mariuannastluisborg.autos/sinema1002/index.m3u8?expires=1798891200&sig=JVHEPI1XsCHEarEqkqekzQ
+https://lord.mariuannastluisborg.autos/sinema1002/index.m3u8?expires=1798912800&sig=laqoRSWEKz00i08kKmwSXw
 #EXTINF:-1 group-title="DeaTHLesS",DREAM TÜRK TV HD
 https://live.duhnet.tv/S2/HLS_LIVE/dreamturknp/playlist.m3u8
 #EXTINF:-1 group-title="DeaTHLesS",TRT MUZIK HD
@@ -166,23 +174,23 @@ https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/broadcast_5c9e17
 #EXTINF:-1 group-title="DeaTHLesS",Number 1 HD
 https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/broadcast_5c9e187770143.smil/playlist.m3u8
 #EXTINF:-1 group-title="DeaTHLesS",CARTON NETWORK
-https://lord.mariuannastluisborg.autos/cartoonnetwork/index.m3u8?expires=1798891200&sig=nYWk9Jeycphx9D6DFWGa8w
+https://lord.mariuannastluisborg.autos/cartoonnetwork/index.m3u8?expires=1798912800&sig=Riv8BhnlWqWFg_JvjpFllA
 #EXTINF:-1 group-title="DeaTHLesS",Nickelodeon HD
 http://fl1.moveonjoy.com/NICKELODEON/index.m3u8
 #EXTINF:-1 group-title="DeaTHLesS",Disney JR
 https://saran-live.ercdn.net/disneyjunior/index.m3u8
 #EXTINF:-1 group-title="DeaTHLesS",LOVE NATURE
-https://one.st23.lol/hls/lovenature/index.m3u8?expires=1798891200&sig=q-8cjMRxSlxF0RKBTCIpng
+https://one.st23.lol/hls/lovenature/index.m3u8?expires=1798912800&sig=W4CQn1UiZrPvczx8uY7SzA
 #EXTINF:-1 group-title="DeaTHLesS",VIASAT HISTORY
-https://lord.mariuannastluisborg.autos/history/index.m3u8?expires=1798891200&sig=3kAdNBkyUTfp5RSe2QWwNA
+https://lord.mariuannastluisborg.autos/history/index.m3u8?expires=1798912800&sig=n5e3JvtgS9G2TWWnXOxFtQ
 #EXTINF:-1 group-title="DeaTHLesS",TVNET
-https://lord.mariuannastluisborg.autos/tvnet/index.m3u8?expires=1798891200&sig=BVfjU-jurgM4-t6b5TFm_A
+https://lord.mariuannastluisborg.autos/tvnet/index.m3u8?expires=1798912800&sig=JyDf5kmK_8aDl0gkDEU-vQ
 #EXTINF:-1 group-title="DeaTHLesS",SÖZCÜ TV
-https://one.st23.lol/hls/sozcutv/index.m3u8?expires=1798891200&sig=KnUs_FeIkIx9Ev9YZWyJGg
+https://one.st23.lol/hls/sozcutv/index.m3u8?expires=1798912800&sig=YlBCwgx49cLpej_hEFcR8w
 #EXTINF:-1 group-title="DeaTHLesS",BENGÜTÜRK
 https://tv.ensonhaber.com/benguturk/benguturk.m3u8
 #EXTINF:-1 group-title="DeaTHLesS",TV 100
-https://one.st23.lol/hls/tv100/index.m3u8?expires=1798891200&sig=t41NEUz58QpHrBMrHc4Fvg
+https://one.st23.lol/hls/tv100/index.m3u8?expires=1798912800&sig=Xr_w0Q8J5AmDH87lyeqMGA
 #EXTINF:-1 group-title="DeaTHLesS",TRT 2
 https://tv-trt2.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 group-title="DeaTHLesS",TV4
